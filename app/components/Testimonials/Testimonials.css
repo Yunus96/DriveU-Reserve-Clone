@@ -1,0 +1,317 @@
+/* ===========================
+   Testimonials Section
+=========================== */
+
+.testimonials {
+  padding: 70px 0;
+  background: #fff;
+}
+
+.testimonial-header {
+  width: 90%;
+  max-width: 850px;
+  margin: auto;
+  text-align: center;
+}
+
+.testimonial-header h2 {
+  font-size: 32px;
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 14px;
+}
+
+.testimonial-header p {
+  font-size: 15px;
+  line-height: 1.7;
+  color: #5f6368;
+  max-width: 750px;
+  margin: auto;
+}
+
+/* ===========================
+      Statistics
+=========================== */
+
+.stats {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 50px;
+  margin-top: 40px;
+}
+
+.stat {
+  text-align: center;
+}
+
+.stat h3 {
+  font-size: 42px;
+  font-weight: 700;
+  color: #111827;
+}
+
+.stat span {
+  display: block;
+  margin-top: 6px;
+  font-size: 15px;
+  color: #6b7280;
+}
+
+/* ===========================
+      Carousel
+=========================== */
+
+.testimonial-wrapper {
+  position: relative;
+  width: 92%;
+  max-width: 1400px;
+  margin: 55px auto 0;
+}
+
+/* ===========================
+      Card
+=========================== */
+
+.testimonial-card {
+  background: #fff;
+  border: 1px solid #e6e6e6;
+  border-radius: 18px;
+  padding: 24px;
+  height: 380px;
+  display: flex;
+  flex-direction: column;
+}
+
+.quote-icon {
+  font-size: 32px;
+  color: #d8f3e3;
+}
+
+.stars {
+  display: flex;
+  gap: 4px;
+  margin: 12px 0;
+}
+
+.star {
+  color: #e5e5e5;
+  font-size: 14px;
+}
+
+.star.active {
+  color: #36b36a;
+}
+
+.review {
+  font-size: 14px;
+  line-height: 1.7;
+  color: #111827;
+  min-height: 125px;
+}
+
+.tag {
+  display: inline-flex;
+  align-items: center;
+  width: fit-content;
+  margin-top: 14px;
+  background: #eef8f1;
+  color: #36b36a;
+  padding: 7px 14px;
+  border-radius: 40px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.divider {
+  margin: 20px 0;
+  border-top: 1px solid #ececec;
+}
+
+/* ===========================
+      User
+=========================== */
+
+.user {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: auto;
+}
+
+.user img {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.user h4 {
+  font-size: 18px;
+  color: #111827;
+  margin-bottom: 2px;
+}
+
+.user span {
+  color: #6b7280;
+  font-size: 14px;
+}
+
+/* ===========================
+      Navigation
+=========================== */
+
+.swiper-button-prev-custom,
+.swiper-button-next-custom {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 1px solid #dddddd;
+  background: white;
+  cursor: pointer;
+  z-index: 100;
+  box-shadow: 0 4px 12px rgba(0,0,0,.08);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  transition: .3s;
+}
+
+.swiper-button-prev-custom:hover,
+.swiper-button-next-custom:hover {
+  background: #36b36a;
+  color: white;
+}
+
+.swiper-button-prev-custom {
+  left: -22px;
+}
+
+.swiper-button-next-custom {
+  right: -22px;
+}
+
+/* ===========================
+      Pagination
+=========================== */
+
+.swiper-pagination {
+  position: relative !important;
+  margin-top: 35px;
+}
+
+.swiper-pagination-bullet {
+  width: 8px;
+  height: 8px;
+  background: #d5d5d5;
+  opacity: 1;
+}
+
+.swiper-pagination-bullet-active {
+  width: 24px;
+  border-radius: 20px;
+  background: #36b36a;
+}
+
+/* ===========================
+      Responsive
+=========================== */
+
+@media (max-width:1200px) {
+
+  .testimonial-header h2 {
+    font-size: 28px;
+  }
+
+  .testimonial-header p {
+    font-size: 14px;
+  }
+
+  .stats {
+    gap: 30px;
+  }
+
+  .stat h3 {
+    font-size: 36px;
+  }
+
+  .stat span {
+    font-size: 14px;
+  }
+
+  .testimonial-card {
+    height: auto;
+  }
+
+}
+
+@media (max-width:768px) {
+
+  .testimonials {
+    padding: 50px 20px;
+  }
+
+  .testimonial-header h2 {
+    font-size: 24px;
+  }
+
+  .testimonial-header p {
+    font-size: 14px;
+    line-height: 1.6;
+  }
+
+  .stats {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .stat h3 {
+    font-size: 30px;
+  }
+
+  .stat span {
+    font-size: 13px;
+  }
+
+  .testimonial-card {
+    padding: 20px;
+  }
+
+  .quote-icon {
+    font-size: 28px;
+  }
+
+  .review {
+    font-size: 13px;
+    min-height: auto;
+  }
+
+  .tag {
+    font-size: 10px;
+    padding: 6px 12px;
+  }
+
+  .user img {
+    width: 42px;
+    height: 42px;
+  }
+
+  .user h4 {
+    font-size: 16px;
+  }
+
+  .user span {
+    font-size: 13px;
+  }
+
+  .swiper-button-prev-custom,
+  .swiper-button-next-custom {
+    display: none;
+  }
+
+}

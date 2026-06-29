@@ -1,0 +1,676 @@
+/* ==========================================
+   Cars Page
+========================================== */
+
+.cars-page {
+    background: #f8f9fb;
+    min-height: 100vh;
+    padding: 24px 0 60px;
+}
+
+.cars-container {
+    width: 92%;
+    max-width: 1400px;
+    margin: auto;
+}
+
+/* ==========================================
+   Search Summary
+========================================== */
+
+.search-summary {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 28px;
+    flex-wrap: wrap;
+}
+
+.summary-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    background: #fff;
+    border: 1px solid #e5e7eb;
+    border-radius: 30px;
+
+    padding: 10px 18px;
+    min-width: 150px;
+}
+
+.summary-item svg {
+    font-size: 15px;
+    color: #808080;
+}
+
+.summary-item div {
+    display: flex;
+    flex-direction: column;
+}
+
+.summary-item small {
+    font-size: 8px;
+    text-transform: uppercase;
+    color: #9ca3af;
+    font-weight: 600;
+    letter-spacing: .4px;
+}
+
+.summary-item strong {
+    font-size: 11px;
+    color: #111827;
+    font-weight: 600;
+}
+
+.search-btn {
+    border: none;
+    background: #36b36a;
+    color: white;
+
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    padding: 11px 24px;
+    border-radius: 8px;
+
+    font-size: 12px;
+    font-weight: 600;
+
+    cursor: pointer;
+    transition: .3s;
+}
+
+.search-btn:hover {
+    background: #279857;
+}
+
+/* ==========================================
+   Layout
+========================================== */
+
+.cars-layout {
+    display: grid;
+    grid-template-columns: 260px 1fr;
+    gap: 30px;
+}
+
+/* ==========================================
+   Sidebar
+========================================== */
+
+.sidebar {
+    width: 260px;
+    background: #fff;
+    padding: 10px 20px;
+}
+
+.filter-group {
+    margin-bottom: 34px;
+}
+
+.filter-group h3 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    font-size: 12px;
+    font-weight: 700;
+    color: #111827;
+
+    margin-bottom: 16px;
+}
+
+/* ==========================================
+   City List
+========================================== */
+
+.city-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.city-list li {
+    padding: 9px 12px;
+    margin-bottom: 5px;
+
+    border-radius: 8px;
+
+    font-size: 12px;
+    font-weight: 500;
+
+    color: #374151;
+    cursor: pointer;
+
+    transition: .2s;
+}
+
+.city-list li:hover {
+    background: #eef8f2;
+}
+
+.city-list li.active {
+    background: #dff3e7;
+    color: #111827;
+    font-weight: 600;
+}
+
+/* ==========================================
+   Checkbox / Radio
+========================================== */
+
+.filter-group label {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+
+    gap: 10px;
+    margin-bottom: 12px;
+
+    cursor: pointer;
+
+    font-size: 12px;
+    font-weight: 500;
+    color: #111827;
+}
+
+.filter-group label div {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.filter-group label span {
+    color: #6b7280;
+    font-size: 10px;
+}
+
+.filter-group input[type="checkbox"] {
+    appearance: none;
+
+    width: 14px;
+    height: 14px;
+
+    border: 1px solid #d1d5db;
+    border-radius: 3px;
+
+    margin-right: 10px;
+
+    cursor: pointer;
+}
+
+.filter-group input[type="checkbox"]:checked {
+    background: #36b36a;
+    border-color: #36b36a;
+}
+
+.filter-group input[type="radio"] {
+    appearance: none;
+
+    width: 14px;
+    height: 14px;
+
+    border-radius: 50%;
+    border: 1px solid #d1d5db;
+
+    margin-right: 10px;
+
+    position: relative;
+    cursor: pointer;
+}
+
+.filter-group input[type="radio"]:checked::after {
+    content: "";
+
+    width: 6px;
+    height: 6px;
+
+    background: #36b36a;
+    border-radius: 50%;
+
+    position: absolute;
+    top: 3px;
+    left: 3px;
+}
+
+/* ==========================================
+   Price Slider
+========================================== */
+
+.price-label {
+    text-align: right;
+
+    font-size: 10px;
+    color: #6b7280;
+
+    margin-bottom: 10px;
+}
+
+.filter-group input[type="range"] {
+    width: 100%;
+    height: 4px;
+
+    appearance: none;
+    border-radius: 20px;
+
+    background: #36b36a;
+}
+
+.filter-group input[type="range"]::-webkit-slider-thumb {
+    appearance: none;
+
+    width: 16px;
+    height: 16px;
+
+    border-radius: 50%;
+    background: white;
+    border: 1px solid #d1d5db;
+
+    cursor: pointer;
+}
+
+/* ==========================================
+   Cars Header
+========================================== */
+
+.cars-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    margin-bottom: 18px;
+}
+
+.cars-header h3 {
+    font-size: 16px;
+    font-weight: 700;
+    color: #111827;
+}
+
+.favorite-toggle {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    font-size: 12px;
+}
+
+.favorite-toggle input {
+    width: 16px;
+    height: 16px;
+}
+
+/* ==========================================
+   Cars List
+========================================== */
+
+.cars-list {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+/* ==========================================
+   Card
+========================================== */
+
+.car-card {
+    display: grid;
+    grid-template-columns: 210px 1fr 160px;
+
+    background: #fff;
+    border: 1px solid #ececec;
+    border-radius: 14px;
+
+    overflow: hidden;
+
+    transition: .3s;
+}
+
+.car-card:hover {
+    box-shadow: 0 8px 20px rgba(0,0,0,.06);
+}
+
+.car-image {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.car-image img {
+    width: 170px;
+    object-fit: contain;
+}
+
+/* ==========================================
+   Car Details
+========================================== */
+
+.car-details {
+    padding: 22px 26px;
+}
+
+.car-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.car-top h2 {
+    font-size: 18px;
+    font-weight: 700;
+    color: #111827;
+    margin-bottom: 8px;
+}
+
+.badge {
+    display: inline-block;
+
+    background: #eef0f3;
+
+    padding: 4px 10px;
+
+    border-radius: 30px;
+
+    font-size: 10px;
+    font-weight: 600;
+}
+/* ==========================================
+   Wishlist Button
+========================================== */
+
+.wishlist-btn {
+    width: 38px;
+    height: 38px;
+
+    border: 1px solid #dddddd;
+    border-radius: 50%;
+
+    background: #fff;
+    color: #6b7280;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    cursor: pointer;
+    transition: .3s;
+}
+
+.wishlist-btn:hover {
+    color: #36b36a;
+    border-color: #36b36a;
+}
+
+/* ==========================================
+   Specifications
+========================================== */
+
+.specs {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 18px;
+
+    margin: 16px 0 14px;
+}
+
+.specs span {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+
+    font-size: 12px;
+    color: #4b5563;
+}
+
+.specs svg {
+    color: #36b36a;
+    font-size: 11px;
+}
+
+/* ==========================================
+   Features
+========================================== */
+
+.features {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
+.features span {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+
+    font-size: 12px;
+    color: #555;
+}
+
+.features svg {
+    color: #36b36a;
+    font-size: 11px;
+}
+
+/* ==========================================
+   Price Section
+========================================== */
+
+.price-box {
+    border-left: 1px solid #ececec;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    padding: 22px 18px;
+}
+
+.price-box h2 {
+    font-size: 22px;
+    font-weight: 700;
+    color: #111827;
+    margin-bottom: 4px;
+}
+
+.price-box small {
+    font-size: 10px;
+    color: #6b7280;
+    margin-bottom: 18px;
+}
+
+.price-box button {
+    width: 100%;
+
+    border: none;
+    border-radius: 8px;
+
+    background: #36b36a;
+    color: white;
+
+    padding: 10px 0;
+
+    font-size: 12px;
+    font-weight: 600;
+
+    cursor: pointer;
+    transition: .3s;
+}
+
+.price-box button:hover {
+    background: #279857;
+}
+
+/* ==========================================
+   Empty State
+========================================== */
+
+.empty-state {
+    background: white;
+    border: 1px solid #ececec;
+    border-radius: 14px;
+
+    padding: 70px 20px;
+
+    text-align: center;
+}
+
+.empty-state h2 {
+    font-size: 22px;
+    color: #111827;
+    margin-bottom: 10px;
+}
+
+.empty-state p {
+    font-size: 13px;
+    color: #6b7280;
+}
+
+/* ==========================================
+   Tablet
+========================================== */
+
+@media (max-width: 1200px) {
+
+    .cars-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .sidebar {
+        width: 100%;
+        border: 1px solid #ececec;
+        border-radius: 12px;
+        margin-bottom: 24px;
+    }
+
+}
+
+/* ==========================================
+   Mobile
+========================================== */
+
+@media (max-width: 900px) {
+
+    .car-card {
+        grid-template-columns: 1fr;
+    }
+
+    .price-box {
+        border-left: none;
+        border-top: 1px solid #ececec;
+    }
+
+    .car-image img {
+        width: 220px;
+    }
+
+    .cars-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+}
+
+/* ==========================================
+   Small Mobile
+========================================== */
+
+@media (max-width: 768px) {
+
+    .cars-page {
+        padding: 20px 0 40px;
+    }
+
+    .cars-container {
+        width: 95%;
+    }
+
+    .search-summary {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .summary-item {
+        width: 100%;
+    }
+
+    .search-btn {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .sidebar {
+        padding: 18px;
+    }
+
+    .filter-group {
+        margin-bottom: 28px;
+    }
+
+    .filter-group h3 {
+        font-size: 13px;
+    }
+
+    .city-list li {
+        font-size: 12px;
+    }
+
+    .filter-group label {
+        font-size: 12px;
+    }
+
+    .car-details {
+        padding: 18px;
+    }
+
+    .car-top {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .car-top h2 {
+        font-size: 16px;
+    }
+
+    .badge {
+        font-size: 9px;
+        padding: 4px 8px;
+    }
+
+    .specs,
+    .features {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+    }
+
+    .specs span,
+    .features span {
+        font-size: 11px;
+    }
+
+    .price-box h2 {
+        font-size: 20px;
+    }
+
+    .price-box button {
+        font-size: 11px;
+        padding: 9px;
+    }
+
+    .empty-state h2 {
+        font-size: 18px;
+    }
+
+    .empty-state p {
+        font-size: 12px;
+    }
+
+}
